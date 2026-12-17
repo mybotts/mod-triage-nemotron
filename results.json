@@ -1,0 +1,8 @@
+{
+  "total": 150,
+  "action_accuracy": 0.7733333333333333,
+  "category_accuracy": 0.9,
+  "latency_median_ms": 889,
+  "latency_p95_ms": 1260,
+  "mock": false
+}
